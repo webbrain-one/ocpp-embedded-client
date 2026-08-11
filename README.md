@@ -1,3 +1,5 @@
+
+
 # OCPP Embedded Client  
 ### Brief Description
 This is an STM32 Arduino implementation of an OCPP-1.6 client. Websocket communication is delegated to a VCON device (https://vcon.io/), which is providing a transparent  serial-websocket bridge. JSON RPC handling is done using the mjson library from Cesanta (https://github.com/cesanta/mjson). 
@@ -9,5 +11,7 @@ This code has been tested on an STM32F091RC with 32K RAM of which 15K are static
 Some C++ STL components are used such as map and vector.
 
 ### Known Issues
+
+- `include/Types/Types.h` contains a typo in `RegistrationStatusMap`: the key `"Rending"` should be `"Pending"` to correctly map OCPP 1.6 `RegistrationStatus` responses.
 
 ---
